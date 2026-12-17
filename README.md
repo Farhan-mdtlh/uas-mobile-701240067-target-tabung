@@ -54,5 +54,16 @@ Banyak mahasiswa maupun masyarakat umum kesulitan menyisihkan uang untuk tujuan 
 2. Clone repositori ini ke komputer lokal Anda.
 3. Masuk ke direktori proyek (`cd target_tabung`).
 4. Unduh seluruh dependensi paket yang dibutuhkan:
-   ```bash
+ ```bash
    flutter pub get
+   ```
+5. Jalankan aplikasi di emulator atau HP Android yang terhubung:
+   ```bash
+   flutter run
+   ```
+
+---
+
+## Tautan Luaran Proyek
+* **Unduh APK Release (v1.0.0):** https://github.com/Farhan-mdtlh/uas-mobile-701240067-target-tabung/releases/tag/v1.0.0
+* **Video Demo Aplikasi:** *(isi nanti setelah video diunggah ke YouTube Unlisted / Google Drive)*
